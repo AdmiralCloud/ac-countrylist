@@ -1,3 +1,12 @@
+## [1.0.27](https://github.com/admiralcloud/ac-countrylist/compare/v1.0.26..v1.0.27) (2026-11-29 14:15:55)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [1a62b29862a8a41d40314740717041966135a4ab](https://github.com/admiralcloud/ac-countrylist/commit/1a62b29862a8a41d40314740717041966135a4ab)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [1.0.26](https://github.com/admiralcloud/ac-countrylist/compare/v1.0.25..v1.0.26) (2026-10-16 15:05:35)
 
 
